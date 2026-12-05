@@ -1,0 +1,388 @@
+2026-12-05 10:58:53 [127.0.0.1][-][lsv8nhqpfdaoivbvg5akjqdvhuvcni3h][error][yii\base\InvalidArgumentException] yii\base\InvalidArgumentException: Hash is invalid. in C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Security.php:583
+Stack trace:
+#0 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\models\User.php(115): yii\base\Security->validatePassword()
+#1 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\models\LoginForm.php(50): app\models\User->validatePassword()
+#2 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\validators\InlineValidator.php(84): app\models\LoginForm->validatePassword()
+#3 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\validators\Validator.php(261): yii\validators\InlineValidator->validateAttribute()
+#4 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Model.php(367): yii\validators\Validator->validateAttributes()
+#5 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\models\LoginForm.php(62): yii\base\Model->validate()
+#6 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\controllers\SiteController.php(79): app\models\LoginForm->login()
+#7 [internal function]: app\controllers\SiteController->actionLogin()
+#8 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\InlineAction.php(57): call_user_func_array()
+#9 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Controller.php(178): yii\base\InlineAction->runWithParams()
+#10 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Module.php(552): yii\base\Controller->runAction()
+#11 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction()
+#12 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Application.php(384): yii\web\Application->handleRequest()
+#13 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\web\index.php(12): yii\base\Application->run()
+#14 {main}
+2026-12-05 10:58:53 [127.0.0.1][-][lsv8nhqpfdaoivbvg5akjqdvhuvcni3h][info][application] $_GET = []
+
+$_POST = [
+    '_csrf' => 'zsPXJAflofCij1xtFTxmmL47dCUYknZgf_oMSDTZQVaJ84dIU7DVuey3NzR6BAvL02NDbVrXAAI8sT4ZepcnYA=='
+    'LoginForm' => [
+        'email' => 'zxc@mail.ru'
+        'password' => '123123'
+        'rememberMe' => '1'
+    ]
+    'login-button' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => 'adc43c39ff60872dfc8ae9529706b55d1ece50b0725b18d08ebda5fa8a98376ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"G0PlTUtIN8kYo8mSmX7HBEvbCK2QNNf6\";}'
+    'PHPSESSID' => 'lsv8nhqpfdaoivbvg5akjqdvhuvcni3h'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'hqhbve'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => '127.0.0.1'
+    'HTTP_X_REAL_IP' => '127.0.0.1'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_CONNECTION' => 'close'
+    'CONTENT_LENGTH' => '234'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Microsoft Edge\";v=\"158\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0'
+    'HTTP_ORIGIN' => 'http://127.0.0.1'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://127.0.0.1/Ekzamen/basic/web/site/login'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru,en;q=0.9,en-GB;q=0.8,en-US;q=0.7'
+    'HTTP_COOKIE' => '_csrf=adc43c39ff60872dfc8ae9529706b55d1ece50b0725b18d08ebda5fa8a98376ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22G0PlTUtIN8kYo8mSmX7HBEvbCK2QNNf6%22%3B%7D; PHPSESSID=lsv8nhqpfdaoivbvg5akjqdvhuvcni3h'
+    'PATH' => 'c:\\openserver\\modules\\php\\PHP_8.0\\ext;c:\\openserver\\modules\\php\\PHP_8.0\\pear;c:\\openserver\\modules\\php\\PHP_8.0\\pear\\bin;c:\\openserver\\modules\\php\\PHP_8.0;c:\\openserver\\modules\\wget\\bin;c:\\openserver\\modules\\database\\MySQL-8.0\\bin;c:\\openserver\\modules\\database\\PostgreSQL-9.5\\bin;c:\\openserver\\modules\\database\\PostgreSQL-9.5\\lib;c:\\openserver\\modules\\http\\Apache_2.4-PHP_8.0+Nginx_1.19\\bin;c:\\openserver\\modules\\http\\Apache_2.4-PHP_8.0+Nginx_1.19;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\system32\\Wbem;C:\\Windows\\SysWOW64'
+    'SystemRoot' => 'C:\\Windows'
+    'COMSPEC' => 'C:\\Windows\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW'
+    'WINDIR' => 'C:\\Windows'
+    'SERVER_SIGNATURE' => ''
+    'SERVER_SOFTWARE' => 'Apache'
+    'SERVER_NAME' => '127.0.0.1'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/OpenServer/domains/Ekzamen'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/OpenServer/domains/Ekzamen'
+    'SERVER_ADMIN' => '[no address given]'
+    'SCRIPT_FILENAME' => 'C:/OpenServer/domains/Ekzamen/Ekzamen/basic/web/index.php'
+    'REMOTE_PORT' => '52394'
+    'REDIRECT_URL' => '/Ekzamen/basic/web/site/login'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.0'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/Ekzamen/basic/web/site/login'
+    'SCRIPT_NAME' => '/Ekzamen/basic/web/index.php'
+    'PHP_SELF' => '/Ekzamen/basic/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1796457533.7941
+    'REQUEST_TIME' => 1796457533
+    'argv' => []
+    'argc' => 0
+]
+2026-12-05 11:04:34 [127.0.0.1][-][lsv8nhqpfdaoivbvg5akjqdvhuvcni3h][error][yii\base\InvalidArgumentException] yii\base\InvalidArgumentException: Hash is invalid. in C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Security.php:583
+Stack trace:
+#0 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\models\User.php(129): yii\base\Security->validatePassword()
+#1 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\models\LoginForm.php(50): app\models\User->validatePassword()
+#2 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\validators\InlineValidator.php(84): app\models\LoginForm->validatePassword()
+#3 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\validators\Validator.php(261): yii\validators\InlineValidator->validateAttribute()
+#4 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Model.php(367): yii\validators\Validator->validateAttributes()
+#5 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\models\LoginForm.php(62): yii\base\Model->validate()
+#6 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\controllers\SiteController.php(79): app\models\LoginForm->login()
+#7 [internal function]: app\controllers\SiteController->actionLogin()
+#8 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\InlineAction.php(57): call_user_func_array()
+#9 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Controller.php(178): yii\base\InlineAction->runWithParams()
+#10 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Module.php(552): yii\base\Controller->runAction()
+#11 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction()
+#12 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Application.php(384): yii\web\Application->handleRequest()
+#13 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\web\index.php(12): yii\base\Application->run()
+#14 {main}
+2026-12-05 11:04:34 [127.0.0.1][-][lsv8nhqpfdaoivbvg5akjqdvhuvcni3h][info][application] $_GET = []
+
+$_POST = [
+    '_csrf' => 'zsPXJAflofCij1xtFTxmmL47dCUYknZgf_oMSDTZQVaJ84dIU7DVuey3NzR6BAvL02NDbVrXAAI8sT4ZepcnYA=='
+    'LoginForm' => [
+        'email' => 'zxc@mail.ru'
+        'password' => '123123'
+        'rememberMe' => '1'
+    ]
+    'login-button' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => 'adc43c39ff60872dfc8ae9529706b55d1ece50b0725b18d08ebda5fa8a98376ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"G0PlTUtIN8kYo8mSmX7HBEvbCK2QNNf6\";}'
+    'PHPSESSID' => 'lsv8nhqpfdaoivbvg5akjqdvhuvcni3h'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'hqhbve'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => '127.0.0.1'
+    'HTTP_X_REAL_IP' => '127.0.0.1'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_CONNECTION' => 'close'
+    'CONTENT_LENGTH' => '234'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Microsoft Edge\";v=\"158\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0'
+    'HTTP_ORIGIN' => 'http://127.0.0.1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://127.0.0.1/Ekzamen/basic/web/site/login'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru,en;q=0.9,en-GB;q=0.8,en-US;q=0.7'
+    'HTTP_COOKIE' => '_csrf=adc43c39ff60872dfc8ae9529706b55d1ece50b0725b18d08ebda5fa8a98376ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22G0PlTUtIN8kYo8mSmX7HBEvbCK2QNNf6%22%3B%7D; PHPSESSID=lsv8nhqpfdaoivbvg5akjqdvhuvcni3h'
+    'PATH' => 'c:\\openserver\\modules\\php\\PHP_8.0\\ext;c:\\openserver\\modules\\php\\PHP_8.0\\pear;c:\\openserver\\modules\\php\\PHP_8.0\\pear\\bin;c:\\openserver\\modules\\php\\PHP_8.0;c:\\openserver\\modules\\wget\\bin;c:\\openserver\\modules\\database\\MySQL-8.0\\bin;c:\\openserver\\modules\\database\\PostgreSQL-9.5\\bin;c:\\openserver\\modules\\database\\PostgreSQL-9.5\\lib;c:\\openserver\\modules\\http\\Apache_2.4-PHP_8.0+Nginx_1.19\\bin;c:\\openserver\\modules\\http\\Apache_2.4-PHP_8.0+Nginx_1.19;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\system32\\Wbem;C:\\Windows\\SysWOW64'
+    'SystemRoot' => 'C:\\Windows'
+    'COMSPEC' => 'C:\\Windows\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW'
+    'WINDIR' => 'C:\\Windows'
+    'SERVER_SIGNATURE' => ''
+    'SERVER_SOFTWARE' => 'Apache'
+    'SERVER_NAME' => '127.0.0.1'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/OpenServer/domains/Ekzamen'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/OpenServer/domains/Ekzamen'
+    'SERVER_ADMIN' => '[no address given]'
+    'SCRIPT_FILENAME' => 'C:/OpenServer/domains/Ekzamen/Ekzamen/basic/web/index.php'
+    'REMOTE_PORT' => '52489'
+    'REDIRECT_URL' => '/Ekzamen/basic/web/site/login'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.0'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/Ekzamen/basic/web/site/login'
+    'SCRIPT_NAME' => '/Ekzamen/basic/web/index.php'
+    'PHP_SELF' => '/Ekzamen/basic/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1796457874.7731
+    'REQUEST_TIME' => 1796457874
+    'argv' => []
+    'argc' => 0
+]
+2026-12-05 11:04:40 [127.0.0.1][-][lsv8nhqpfdaoivbvg5akjqdvhuvcni3h][error][yii\base\InvalidArgumentException] yii\base\InvalidArgumentException: Hash is invalid. in C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Security.php:583
+Stack trace:
+#0 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\models\User.php(129): yii\base\Security->validatePassword()
+#1 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\models\LoginForm.php(50): app\models\User->validatePassword()
+#2 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\validators\InlineValidator.php(84): app\models\LoginForm->validatePassword()
+#3 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\validators\Validator.php(261): yii\validators\InlineValidator->validateAttribute()
+#4 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Model.php(367): yii\validators\Validator->validateAttributes()
+#5 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\models\LoginForm.php(62): yii\base\Model->validate()
+#6 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\controllers\SiteController.php(79): app\models\LoginForm->login()
+#7 [internal function]: app\controllers\SiteController->actionLogin()
+#8 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\InlineAction.php(57): call_user_func_array()
+#9 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Controller.php(178): yii\base\InlineAction->runWithParams()
+#10 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Module.php(552): yii\base\Controller->runAction()
+#11 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction()
+#12 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Application.php(384): yii\web\Application->handleRequest()
+#13 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\web\index.php(12): yii\base\Application->run()
+#14 {main}
+2026-12-05 11:04:40 [127.0.0.1][-][lsv8nhqpfdaoivbvg5akjqdvhuvcni3h][info][application] $_GET = []
+
+$_POST = [
+    '_csrf' => 'zsPXJAflofCij1xtFTxmmL47dCUYknZgf_oMSDTZQVaJ84dIU7DVuey3NzR6BAvL02NDbVrXAAI8sT4ZepcnYA=='
+    'LoginForm' => [
+        'email' => 'zxc@mail.ru'
+        'password' => '123123'
+        'rememberMe' => '1'
+    ]
+    'login-button' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => 'adc43c39ff60872dfc8ae9529706b55d1ece50b0725b18d08ebda5fa8a98376ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"G0PlTUtIN8kYo8mSmX7HBEvbCK2QNNf6\";}'
+    'PHPSESSID' => 'lsv8nhqpfdaoivbvg5akjqdvhuvcni3h'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'hqhbve'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => '127.0.0.1'
+    'HTTP_X_REAL_IP' => '127.0.0.1'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_CONNECTION' => 'close'
+    'CONTENT_LENGTH' => '234'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Microsoft Edge\";v=\"158\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0'
+    'HTTP_ORIGIN' => 'http://127.0.0.1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://127.0.0.1/Ekzamen/basic/web/site/login'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru,en;q=0.9,en-GB;q=0.8,en-US;q=0.7'
+    'HTTP_COOKIE' => '_csrf=adc43c39ff60872dfc8ae9529706b55d1ece50b0725b18d08ebda5fa8a98376ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22G0PlTUtIN8kYo8mSmX7HBEvbCK2QNNf6%22%3B%7D; PHPSESSID=lsv8nhqpfdaoivbvg5akjqdvhuvcni3h'
+    'PATH' => 'c:\\openserver\\modules\\php\\PHP_8.0\\ext;c:\\openserver\\modules\\php\\PHP_8.0\\pear;c:\\openserver\\modules\\php\\PHP_8.0\\pear\\bin;c:\\openserver\\modules\\php\\PHP_8.0;c:\\openserver\\modules\\wget\\bin;c:\\openserver\\modules\\database\\MySQL-8.0\\bin;c:\\openserver\\modules\\database\\PostgreSQL-9.5\\bin;c:\\openserver\\modules\\database\\PostgreSQL-9.5\\lib;c:\\openserver\\modules\\http\\Apache_2.4-PHP_8.0+Nginx_1.19\\bin;c:\\openserver\\modules\\http\\Apache_2.4-PHP_8.0+Nginx_1.19;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\system32\\Wbem;C:\\Windows\\SysWOW64'
+    'SystemRoot' => 'C:\\Windows'
+    'COMSPEC' => 'C:\\Windows\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW'
+    'WINDIR' => 'C:\\Windows'
+    'SERVER_SIGNATURE' => ''
+    'SERVER_SOFTWARE' => 'Apache'
+    'SERVER_NAME' => '127.0.0.1'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/OpenServer/domains/Ekzamen'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/OpenServer/domains/Ekzamen'
+    'SERVER_ADMIN' => '[no address given]'
+    'SCRIPT_FILENAME' => 'C:/OpenServer/domains/Ekzamen/Ekzamen/basic/web/index.php'
+    'REMOTE_PORT' => '52495'
+    'REDIRECT_URL' => '/Ekzamen/basic/web/site/login'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.0'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/Ekzamen/basic/web/site/login'
+    'SCRIPT_NAME' => '/Ekzamen/basic/web/index.php'
+    'PHP_SELF' => '/Ekzamen/basic/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1796457880.014
+    'REQUEST_TIME' => 1796457880
+    'argv' => []
+    'argc' => 0
+]
+2026-12-05 11:05:05 [127.0.0.1][-][lsv8nhqpfdaoivbvg5akjqdvhuvcni3h][error][yii\base\InvalidArgumentException] yii\base\InvalidArgumentException: Hash is invalid. in C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Security.php:583
+Stack trace:
+#0 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\models\User.php(129): yii\base\Security->validatePassword()
+#1 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\models\LoginForm.php(50): app\models\User->validatePassword()
+#2 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\validators\InlineValidator.php(84): app\models\LoginForm->validatePassword()
+#3 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\validators\Validator.php(261): yii\validators\InlineValidator->validateAttribute()
+#4 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Model.php(367): yii\validators\Validator->validateAttributes()
+#5 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\models\LoginForm.php(62): yii\base\Model->validate()
+#6 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\controllers\SiteController.php(79): app\models\LoginForm->login()
+#7 [internal function]: app\controllers\SiteController->actionLogin()
+#8 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\InlineAction.php(57): call_user_func_array()
+#9 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Controller.php(178): yii\base\InlineAction->runWithParams()
+#10 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Module.php(552): yii\base\Controller->runAction()
+#11 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction()
+#12 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\vendor\yiisoft\yii2\base\Application.php(384): yii\web\Application->handleRequest()
+#13 C:\OpenServer\domains\Ekzamen\Ekzamen\basic\web\index.php(12): yii\base\Application->run()
+#14 {main}
+2026-12-05 11:05:05 [127.0.0.1][-][lsv8nhqpfdaoivbvg5akjqdvhuvcni3h][info][application] $_GET = []
+
+$_POST = [
+    '_csrf' => '-zWZOdu2fIfZNczCfBnCBGF70crqVig1nXOu9WOi85q8BclVj-MIzpcNp5sTIa9XDCPmgqgTXlfeOJykLeyVrA=='
+    'LoginForm' => [
+        'email' => 'zxc@mail.ru'
+        'password' => '123123'
+        'rememberMe' => '1'
+    ]
+    'login-button' => ''
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => 'adc43c39ff60872dfc8ae9529706b55d1ece50b0725b18d08ebda5fa8a98376ca:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"G0PlTUtIN8kYo8mSmX7HBEvbCK2QNNf6\";}'
+    'PHPSESSID' => 'lsv8nhqpfdaoivbvg5akjqdvhuvcni3h'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'hqhbve'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => '127.0.0.1'
+    'HTTP_X_REAL_IP' => '127.0.0.1'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_CONNECTION' => 'close'
+    'CONTENT_LENGTH' => '234'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Microsoft Edge\";v=\"158\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0'
+    'HTTP_ORIGIN' => 'http://127.0.0.1'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://127.0.0.1/Ekzamen/basic/web/site/login'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru,en;q=0.9,en-GB;q=0.8,en-US;q=0.7'
+    'HTTP_COOKIE' => '_csrf=adc43c39ff60872dfc8ae9529706b55d1ece50b0725b18d08ebda5fa8a98376ca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22G0PlTUtIN8kYo8mSmX7HBEvbCK2QNNf6%22%3B%7D; PHPSESSID=lsv8nhqpfdaoivbvg5akjqdvhuvcni3h'
+    'PATH' => 'c:\\openserver\\modules\\php\\PHP_8.0\\ext;c:\\openserver\\modules\\php\\PHP_8.0\\pear;c:\\openserver\\modules\\php\\PHP_8.0\\pear\\bin;c:\\openserver\\modules\\php\\PHP_8.0;c:\\openserver\\modules\\wget\\bin;c:\\openserver\\modules\\database\\MySQL-8.0\\bin;c:\\openserver\\modules\\database\\PostgreSQL-9.5\\bin;c:\\openserver\\modules\\database\\PostgreSQL-9.5\\lib;c:\\openserver\\modules\\http\\Apache_2.4-PHP_8.0+Nginx_1.19\\bin;c:\\openserver\\modules\\http\\Apache_2.4-PHP_8.0+Nginx_1.19;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\system32\\Wbem;C:\\Windows\\SysWOW64'
+    'SystemRoot' => 'C:\\Windows'
+    'COMSPEC' => 'C:\\Windows\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW'
+    'WINDIR' => 'C:\\Windows'
+    'SERVER_SIGNATURE' => ''
+    'SERVER_SOFTWARE' => 'Apache'
+    'SERVER_NAME' => '127.0.0.1'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/OpenServer/domains/Ekzamen'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/OpenServer/domains/Ekzamen'
+    'SERVER_ADMIN' => '[no address given]'
+    'SCRIPT_FILENAME' => 'C:/OpenServer/domains/Ekzamen/Ekzamen/basic/web/index.php'
+    'REMOTE_PORT' => '52511'
+    'REDIRECT_URL' => '/Ekzamen/basic/web/site/login'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.0'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/Ekzamen/basic/web/site/login'
+    'SCRIPT_NAME' => '/Ekzamen/basic/web/index.php'
+    'PHP_SELF' => '/Ekzamen/basic/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1796457905.8717
+    'REQUEST_TIME' => 1796457905
+    'argv' => []
+    'argc' => 0
+]

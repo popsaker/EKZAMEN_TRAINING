@@ -1,0 +1,533 @@
+:root {
+    --green-dark: #244B38;
+    --green: #64866A;
+    --green-light: #E9F0E7;
+    --yellow: #F2B544;
+    --sand: #F3EBDD;
+    --text: #26352C;
+    --muted: #748078;
+    --white: #FFFFFF;
+
+    --radius: 18px;
+}
+
+body {
+    font-family: 'Manrope', Arial, sans-serif;
+    color: var(--text);
+    background: var(--white);
+    margin: 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 700;
+    color: var(--green-dark);
+}
+
+a {
+    transition: 0.25s;
+}
+
+
+
+.site-header {
+    background: var(--white);
+    position: relative;
+    z-index: 100;
+    box-shadow: 0 3px 20px rgba(36, 75, 56, 0.05);
+}
+
+.site-header .navbar {
+    min-height: 85px;
+}
+
+.eco-logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--green-dark) !important;
+    letter-spacing: -1px;
+}
+
+.eco-logo span:not(.logo-icon) {
+    color: var(--green);
+}
+
+.logo-icon {
+    font-size: 24px;
+}
+
+.navbar-nav .nav-link {
+    color: var(--text) !important;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 15px !important;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--green) !important;
+}
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.login-link {
+    color: var(--green-dark);
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.login-link:hover {
+    color: var(--green);
+    text-decoration: none;
+}
+
+
+
+.btn-eco {
+    background: var(--yellow);
+    color: var(--green-dark);
+    border: 2px solid var(--yellow);
+    border-radius: 30px;
+    padding: 13px 27px;
+    font-weight: 700;
+    transition: 0.25s;
+}
+
+.btn-eco:hover {
+    background: #E5A52F;
+    border-color: #E5A52F;
+    color: var(--green-dark);
+    transform: translateY(-2px);
+}
+
+.btn-outline-eco {
+    color: var(--green-dark);
+    border: 2px solid var(--green);
+    border-radius: 30px;
+    padding: 13px 27px;
+    font-weight: 700;
+}
+
+.btn-outline-eco:hover {
+    background: var(--green-dark);
+    color: var(--white);
+}
+
+
+
+.hero-section {
+    background: var(--green-light);
+    padding: 85px 0 95px;
+    overflow: hidden;
+}
+
+.hero-content {
+    padding-right: 45px;
+}
+
+.hero-label,
+.section-label {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.hero-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.hero-label span {
+    display: inline-block;
+    width: 30px;
+    height: 2px;
+    background: var(--yellow);
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    line-height: 1.18;
+    margin-bottom: 25px;
+    letter-spacing: -1.5px;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: var(--green);
+}
+
+.hero-description {
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--muted);
+    max-width: 480px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-info {
+    display: flex;
+    gap: 45px;
+    margin-top: 55px;
+}
+
+.hero-info-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-info-item strong {
+    color: var(--green-dark);
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.hero-info-item span {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.hero-image-wrapper {
+    position: relative;
+}
+
+.hero-image {
+    overflow: hidden;
+    border-radius: 180px 25px 25px 25px;
+    height: 480px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-image-badge {
+    position: absolute;
+    left: -25px;
+    bottom: 30px;
+    background: var(--white);
+    border-radius: 15px;
+    padding: 17px 22px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.hero-image-badge > span {
+    font-size: 28px;
+}
+
+.hero-image-badge strong,
+.hero-image-badge small {
+    display: block;
+}
+
+.hero-image-badge strong {
+    color: var(--green-dark);
+    font-size: 14px;
+}
+
+.hero-image-badge small {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+
+
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+.advantages-section {
+    padding: 90px 0;
+    background: var(--white);
+}
+
+.advantage-card {
+    height: 100%;
+    background: var(--green-light);
+    border-radius: var(--radius);
+    padding: 35px 27px;
+    transition: 0.3s;
+}
+
+.advantage-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(36,75,56,0.09);
+}
+
+.advantage-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    background: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.advantage-card h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.advantage-card p {
+    color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+
+.bikes-section {
+    padding: 90px 0;
+    background: #F8FAF7;
+}
+
+.bike-card {
+    height: 100%;
+    overflow: hidden;
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: 0 5px 25px rgba(36,75,56,0.06);
+    transition: 0.3s;
+}
+
+.bike-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(36,75,56,0.12);
+}
+
+.bike-card > img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.bike-card-body {
+    padding: 25px;
+}
+
+.bike-card-body h3 {
+    font-size: 22px;
+}
+
+.bike-card-body p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 48px;
+}
+
+.bike-price {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--green-dark);
+}
+
+.bike-price span {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--muted);
+}
+
+
+
+.routes-section {
+    padding: 90px 0;
+}
+
+.routes-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.routes-content {
+    padding-left: 50px;
+}
+
+.routes-content h2 {
+    font-size: 38px;
+    margin: 20px 0;
+}
+
+.routes-content p {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+
+
+.site-footer {
+    background: var(--green-dark);
+    color: rgba(255,255,255,0.75);
+    padding: 40px 0;
+}
+
+.footer-logo {
+    color: var(--white) !important;
+}
+
+.footer-logo span:not(.logo-icon) {
+    color: #A9C6A7;
+}
+
+.footer-description {
+    font-size: 13px;
+    margin: 5px 0 0;
+}
+
+.site-footer a:not(.eco-logo) {
+    color: var(--white);
+    margin: 0 8px;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: var(--yellow);
+}
+
+
+
+@media (max-width: 991px) {
+
+    .navbar-actions {
+        padding: 15px 0;
+        flex-wrap: wrap;
+    }
+
+    .hero-section {
+        padding: 60px 0;
+    }
+
+    .hero-content {
+        padding-right: 15px;
+        margin-bottom: 50px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-image {
+        height: 400px;
+    }
+
+    .hero-image-badge {
+        left: 10px;
+    }
+
+    .routes-content {
+        padding-left: 15px;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .site-header .navbar {
+        min-height: 70px;
+    }
+
+    .hero-section {
+        padding: 50px 0;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-info {
+        gap: 25px;
+        margin-top: 35px;
+    }
+
+    .hero-image {
+        height: 320px;
+        border-radius: 100px 20px 20px 20px;
+    }
+
+    .hero-image-badge {
+        bottom: 15px;
+        padding: 12px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .advantages-section,
+    .bikes-section,
+    .routes-section {
+        padding: 60px 0;
+    }
+
+    .routes-image {
+        height: 280px;
+        margin-bottom: 25px;
+    }
+
+    .routes-content h2 {
+        font-size: 30px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .site-footer {
+        text-align: center;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .hero-content h1 {
+        font-size: 31px;
+    }
+
+    .hero-info {
+        gap: 15px;
+    }
+
+    .hero-info-item strong {
+        font-size: 21px;
+    }
+}
