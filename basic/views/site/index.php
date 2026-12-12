@@ -179,91 +179,61 @@ $this->title = 'EcoRide — аренда электровелосипедов';
 
         <div class="row">
 
+            <!-- КАРТОЧКА 1: EcoRide City -->
             <div class="col-md-4 mb-4">
-
-                <div class="bike-card">
-
-                    <img
-                        src="<?= Yii::getAlias('@web') ?>/images/bike-city.jpg"
-                        alt="Городской электровелосипед"
-                        class="img-fluid"
-                    >
-
-                    <div class="bike-card-body">
-
-                        <h3>EcoRide City</h3>
-
-                        <p>
-                            Для спокойных прогулок по паркам
-                            и городским дорожкам.
-                        </p>
-
-                        <div class="bike-price">
-                            от 500 ₽ <span>/ час</span>
-                        </div>
-
-                    </div>
-
-                </div>
-
+                <?= Html::a(
+                    '<div class="bike-card">' .
+                        Html::img(Yii::getAlias('@web') . '/images/bike-city.jpg', ['alt' => 'Городской электровелосипед', 'class' => 'img-fluid']) .
+                        '<div class="bike-card-body">' .
+                            '<h3>EcoRide City</h3>' .
+                            '<p>Для спокойных прогулок по паркам и городским дорожкам.</p>' .
+                            '<div class="bike-price">от 500 ₽ <span>/ час</span></div>' .
+                        '</div>' .
+                    '</div>',
+                    ['/rental/create', 'bike_id' => 2], // <--- ID велосипеда EcoRide City (проверьте в базе!)
+                    [
+                        'class' => 'text-decoration-none d-block', 
+                        'style' => 'color: inherit;'
+                    ]
+                ) ?>
             </div>
 
+            <!-- КАРТОЧКА 2: EcoRide Trek -->
             <div class="col-md-4 mb-4">
-
-                <div class="bike-card">
-
-                    <img
-                        src="<?= Yii::getAlias('@web') ?>/images/bike-trek.jpg"
-                        alt="Туристический электровелосипед"
-                        class="img-fluid"
-                    >
-
-                    <div class="bike-card-body">
-
-                        <h3>EcoRide Trek</h3>
-
-                        <p>
-                            Для лесных дорог, длинных прогулок
-                            и путешествий.
-                        </p>
-
-                        <div class="bike-price">
-                            от 700 ₽ <span>/ час</span>
-                        </div>
-
-                    </div>
-
-                </div>
-
+                <?= Html::a(
+                    '<div class="bike-card">' .
+                        Html::img(Yii::getAlias('@web') . '/images/bike-trek.jpg', ['alt' => 'Туристический электровелосипед', 'class' => 'img-fluid']) .
+                        '<div class="bike-card-body">' .
+                            '<h3>EcoRide Trek</h3>' .
+                            '<p>Для лесных дорог, длинных прогулок и путешествий.</p>' .
+                            '<div class="bike-price">от 700 ₽ <span>/ час</span></div>' .
+                        '</div>' .
+                    '</div>',
+                    ['/rental/create', 'bike_id' => 1], // <--- ID велосипеда EcoRide Trek (проверьте в базе!)
+                    [
+                        'class' => 'text-decoration-none d-block', 
+                        'style' => 'color: inherit;'
+                    ]
+                ) ?>
             </div>
 
+            <!-- КАРТОЧКА 3: EcoRide Adventure -->
             <div class="col-md-4 mb-4">
-
-                <div class="bike-card">
-
-                    <img
-                        src="<?= Yii::getAlias('@web') ?>/images/bike-adventure.jpg"
-                        alt="Электровелосипед для бездорожья"
-                        class="img-fluid"
-                    >
-
-                    <div class="bike-card-body">
-
-                        <h3>EcoRide Adventure</h3>
-
-                        <p>
-                            Для любителей приключений
-                            и сложных природных маршрутов.
-                        </p>
-
-                        <div class="bike-price">
-                            от 900 ₽ <span>/ час</span>
-                        </div>
-
-                    </div>
-
-                </div>
-
+                <?= Html::a(
+                    '<div class="bike-card">' .
+                        Html::img(Yii::getAlias('@web') . '/images/bike-adventure.jpg', ['alt' => 'Электровелосипед для бездорожья', 'class' => 'img-fluid']) .
+                        '<div class="bike-card-body">' .
+                            '<h3>EcoRide Adventure</h3>' .
+                            '<p>Для любителей приключений и сложных природных маршрутов.</p>' .
+                            '<div class="bike-price">от 900 ₽ <span>/ час</span></div>' .
+                        '</div>' .
+                    '</div>',
+                    ['/rental/create', 'bike_id' => 3], // <--- ID велосипеда EcoRide Adventure (проверьте в базе!)
+                    [
+                        'class' => 'text-decoration-none d-block', 
+                        'style' => 'color: inherit;'
+                    ]
+                ) ?>
             </div>
 
         </div>

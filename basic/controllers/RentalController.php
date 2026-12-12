@@ -67,6 +67,12 @@ class RentalController extends Controller
     {
         $model = new Rental();
 
+        // Читаем bike_id из URL (если пользователь кликнул на карточку)
+        $bikeId = Yii::$app->request->get('bike_id');
+        if ($bikeId) {
+            $model->bike_id = $bikeId; 
+        }
+
         // Автоподстановка ID пользователя, если он не админ
         if (!Yii::$app->user->identity->isAdmin()) {
             $model->user_id = Yii::$app->user->id;
