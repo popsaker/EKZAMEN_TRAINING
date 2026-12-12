@@ -2,9 +2,9 @@
 
 namespace app\models;
 
+use Yii;
 use yii\base\Model;
 use yii\data\ActiveDataProvider;
-use app\models\Rental;
 
 /**
  * RentalSearch represents the model behind the search form of `app\models\Rental`.
@@ -42,7 +42,8 @@ class RentalSearch extends Rental
     {
         $query = Rental::find();
 
-        // add conditions that should always apply here
+        // Важно: добавляем жадную загрузку связей
+        $query->with(['user', 'bike', 'status']);
 
         $dataProvider = new ActiveDataProvider([
             'query' => $query,
@@ -51,19 +52,25 @@ class RentalSearch extends Rental
         $this->load($params);
 
         if (!$this->validate()) {
-            // uncomment the following line if you do not want to return any records when validation fails
-            // $query->where('0=1');
             return $dataProvider;
         }
 
-        // grid filtering conditions
+        // --- ФИЛЬТРАЦИЯ ПО РОЛЯМ ---
+        $currentUser = Yii::$app->user->identity;
+        
+        // Если пользователь авторизован и он НЕ админ — показываем только его заявки
+        if ($currentUser && !$currentUser->isAdmin()) {
+            $query->andWhere(['user_id' => $currentUser->id]);
+        }
+
+        // Стандартные фильтры
         $query->andFilterWhere([
             'id' => $this->id,
             'user_id' => $this->user_id,
             'bike_id' => $this->bike_id,
+            'status_id' => $this->status_id,
             'start_time' => $this->start_time,
             'end_time' => $this->end_time,
-            'status_id' => $this->status_id,
         ]);
 
         return $dataProvider;

@@ -156,4 +156,13 @@ class User extends ActiveRecord implements IdentityInterface
     {
         $this->access_token = Yii::$app->security->generateRandomString();
     }
+
+        /**
+     * Проверка, является ли текущий пользователь администратором
+     * @return bool
+     */
+    public function isAdmin()
+    {
+        return $this->role_id == 1; // id роли администратора = 1
+    }
 }

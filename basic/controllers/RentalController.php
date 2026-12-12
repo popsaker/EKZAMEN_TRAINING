@@ -9,7 +9,9 @@ use app\models\RentalStatus;
 use app\models\User;
 use yii\web\Controller;
 use yii\web\NotFoundHttpException;
+use yii\web\ForbiddenHttpException; // Для ошибки 403
 use yii\filters\VerbFilter;
+use yii\filters\AccessControl;     // Для ограничения доступа
 use yii\helpers\ArrayHelper;
 use Yii;
 
@@ -17,17 +19,23 @@ class RentalController extends Controller
 {
     public function behaviors()
     {
-        return array_merge(
-            parent::behaviors(),
-            [
-                'verbs' => [
-                    'class' => VerbFilter::className(),
-                    'actions' => [
-                        'delete' => ['POST'],
+        return [
+            'access' => [
+                'class' => AccessControl::class,
+                'rules' => [
+                    [
+                        'allow' => true,
+                        'roles' => ['@'], // Только авторизованные пользователи
                     ],
                 ],
-            ]
-        );
+            ],
+            'verbs' => [
+                'class' => VerbFilter::className(),
+                'actions' => [
+                    'delete' => ['POST'],
+                ],
+            ],
+        ];
     }
 
     public function actionIndex()
@@ -43,14 +51,26 @@ class RentalController extends Controller
 
     public function actionView($id)
     {
+        $model = $this->findModel($id);
+        
+        // Запрещаем смотреть чужую заявку обычному пользователю
+        if (!Yii::$app->user->identity->isAdmin() && $model->user_id != Yii::$app->user->id) {
+            throw new ForbiddenHttpException('Вы не можете просматривать чужую заявку.');
+        }
+
         return $this->render('view', [
-            'model' => $this->findModel($id),
+            'model' => $model,
         ]);
     }
 
     public function actionCreate()
     {
         $model = new Rental();
+
+        // Автоподстановка ID пользователя, если он не админ
+        if (!Yii::$app->user->identity->isAdmin()) {
+            $model->user_id = Yii::$app->user->id;
+        }
 
         if ($this->request->isPost) {
             if ($model->load($this->request->post()) && $model->save()) {
@@ -73,6 +93,11 @@ class RentalController extends Controller
     {
         $model = $this->findModel($id);
 
+        // Запрет на редактирование чужой заявки
+        if (!Yii::$app->user->identity->isAdmin() && $model->user_id != Yii::$app->user->id) {
+            throw new ForbiddenHttpException('Вы не можете редактировать чужую заявку.');
+        }
+
         if ($this->request->isPost && $model->load($this->request->post()) && $model->save()) {
             return $this->redirect(['view', 'id' => $model->id]);
         }
@@ -87,7 +112,14 @@ class RentalController extends Controller
 
     public function actionDelete($id)
     {
-        $this->findModel($id)->delete();
+        $model = $this->findModel($id);
+
+        // Запрет на удаление чужой заявки
+        if (!Yii::$app->user->identity->isAdmin() && $model->user_id != Yii::$app->user->id) {
+            throw new ForbiddenHttpException('Вы не можете удалять чужую заявку.');
+        }
+
+        $model->delete();
 
         return $this->redirect(['index']);
     }

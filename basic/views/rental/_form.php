@@ -15,10 +15,17 @@ use yii\widgets\ActiveForm;
 
     <?php $form = ActiveForm::begin(); ?>
 
-    <?= $form->field($model, 'user_id')->dropDownList(
-        $users,
-        ['prompt' => 'Выберите пользователя']
-    )->label('Пользователь (Email)') ?>
+    <?php if (Yii::$app->user->identity->isAdmin()): ?>
+        <?= $form->field($model, 'user_id')->dropDownList(
+            $users,
+            ['prompt' => 'Выберите пользователя']
+        )->label('Пользователь (Email)') ?>
+    <?php else: ?>
+        <!-- Если это обычный юзер, скрываем от него чужой выбор -->
+        <div class="alert alert-info">
+            Заявка создается от вашего имени.
+        </div>
+    <?php endif; ?>
 
     <?= $form->field($model, 'bike_id')->dropDownList(
         $bikes,
@@ -30,9 +37,9 @@ use yii\widgets\ActiveForm;
         ['prompt' => 'Выберите статус']
     )->label('Статус аренды') ?>
 
-    <?= $form->field($model, 'start_time')->input('datetime-local')->label('Начало аренды') ?>
+    <?= $form->field($model, 'start_time')->input('datetime-local', ['min' => '2020-01-01T00:00'])->label('Начало аренды') ?>
 
-    <?= $form->field($model, 'end_time')->input('datetime-local')->label('Окончание аренды') ?>
+    <?= $form->field($model, 'end_time')->input('datetime-local', ['min' => '2020-01-01T00:00'])->label('Окончание аренды') ?>
 
     <div class="form-group">
         <?= Html::submitButton('Сохранить', ['class' => 'btn btn-success']) ?>
