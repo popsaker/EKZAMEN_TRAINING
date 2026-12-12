@@ -578,3 +578,15 @@ main {
     flex-shrink: 0; /* Запрещаем подвалу сжиматься */
     margin-top: auto; /* Прижимаем к низу */
 }
+/* Фикс для мобильного меню (чтобы шапка всегда была поверх контента) */
+.site-header {
+    position: relative;
+    z-index: 9999; /* Самый высокий приоритет */
+}
+
+/* Убедимся, что на мобильных устройствах картинки не перекрывают клики */
+@media (max-width: 991px) {
+    .hero-section, .hero-image-wrapper, .hero-image, .hero-bike img {
+        z-index: 1 !important;
+    }
+}
