@@ -531,3 +531,18 @@ a {
         font-size: 21px;
     }
 }
+/* Прижимаем подвал к низу экрана */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Минимальная высота на весь экран */
+}
+
+main {
+    flex: 1 0 auto; /* Растягиваем main на все свободное место */
+}
+
+.site-footer {
+    flex-shrink: 0; /* Запрещаем подвалу сжиматься */
+    margin-top: auto; /* Прижимаем к низу */
+}

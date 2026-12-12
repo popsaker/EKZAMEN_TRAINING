@@ -70,6 +70,11 @@ AppAsset::register($this);
             <li class="nav-item">
                  <?= Html::a('Контакты', ['/site/contact'], ['class' => 'nav-link']) ?>
             </li>
+            <?php if (!Yii::$app->user->isGuest && Yii::$app->user->identity->isAdmin()): ?>
+                        <li class="nav-item">
+                            <?= Html::a('Админ-панель', ['/admin/index'], ['class' => 'nav-link text-warning font-weight-bold']) ?>
+                        </li>
+                    <?php endif; ?>
             </ul>
 
                 <div class="navbar-actions">
@@ -122,6 +127,14 @@ AppAsset::register($this);
     </div>
 
     <?= $content ?>
+
+    <?php foreach (Yii::$app->session->getAllFlashes() as $type => $messages): ?>
+    <?php foreach ($messages as $message): ?>
+        <div class="alert alert-<?= $type === 'error' ? 'danger' : 'success' ?>">
+            <?= Html::encode($message) ?>
+        </div>
+    <?php endforeach; ?>
+<?php endforeach; ?>
 
 </main>
 
