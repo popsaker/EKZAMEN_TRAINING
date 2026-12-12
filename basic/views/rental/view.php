@@ -6,8 +6,8 @@ use yii\widgets\DetailView;
 /* @var $this yii\web\View */
 /* @var $model app\models\Rental */
 
-$this->title = $model->id;
-$this->params['breadcrumbs'][] = ['label' => 'Rentals', 'url' => ['index']];
+$this->title = 'Аренда №' . $model->id;
+$this->params['breadcrumbs'][] = ['label' => 'Аренды', 'url' => ['index']];
 $this->params['breadcrumbs'][] = $this->title;
 \yii\web\YiiAsset::register($this);
 ?>
@@ -16,11 +16,11 @@ $this->params['breadcrumbs'][] = $this->title;
     <h1><?= Html::encode($this->title) ?></h1>
 
     <p>
-        <?= Html::a('Update', ['update', 'id' => $model->id], ['class' => 'btn btn-primary']) ?>
-        <?= Html::a('Delete', ['delete', 'id' => $model->id], [
+        <?= Html::a('Редактировать', ['update', 'id' => $model->id], ['class' => 'btn btn-primary']) ?>
+        <?= Html::a('Удалить', ['delete', 'id' => $model->id], [
             'class' => 'btn btn-danger',
             'data' => [
-                'confirm' => 'Are you sure you want to delete this item?',
+                'confirm' => 'Вы уверены, что хотите удалить эту заявку?',
                 'method' => 'post',
             ],
         ]) ?>
@@ -30,11 +30,23 @@ $this->params['breadcrumbs'][] = $this->title;
         'model' => $model,
         'attributes' => [
             'id',
-            'user_id',
-            'bike_id',
-            'start_time',
-            'end_time',
-            'status_id',
+            [
+                'attribute' => 'user_id',
+                'label' => 'Пользователь',
+                'value' => function($model) { return $model->user ? $model->user->email : '—'; }
+            ],
+            [
+                'attribute' => 'bike_id',
+                'label' => 'Электровелосипед',
+                'value' => function($model) { return $model->bike ? $model->bike->name : '—'; }
+            ],
+            'start_time:datetime',
+            'end_time:datetime',
+            [
+                'attribute' => 'status_id',
+                'label' => 'Статус аренды',
+                'value' => function($model) { return $model->status ? $model->status->status : '—'; }
+            ],
         ],
     ]) ?>
 

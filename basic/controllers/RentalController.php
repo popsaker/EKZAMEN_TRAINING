@@ -4,18 +4,17 @@ namespace app\controllers;
 
 use app\models\Rental;
 use app\models\RentalSearch;
+use app\models\Bike;
+use app\models\RentalStatus;
+use app\models\User;
 use yii\web\Controller;
 use yii\web\NotFoundHttpException;
 use yii\filters\VerbFilter;
+use yii\helpers\ArrayHelper;
+use Yii;
 
-/**
- * RentalController implements the CRUD actions for Rental model.
- */
 class RentalController extends Controller
 {
-    /**
-     * @inheritDoc
-     */
     public function behaviors()
     {
         return array_merge(
@@ -31,10 +30,6 @@ class RentalController extends Controller
         );
     }
 
-    /**
-     * Lists all Rental models.
-     * @return mixed
-     */
     public function actionIndex()
     {
         $searchModel = new RentalSearch();
@@ -46,12 +41,6 @@ class RentalController extends Controller
         ]);
     }
 
-    /**
-     * Displays a single Rental model.
-     * @param int $id ID
-     * @return mixed
-     * @throws NotFoundHttpException if the model cannot be found
-     */
     public function actionView($id)
     {
         return $this->render('view', [
@@ -59,17 +48,13 @@ class RentalController extends Controller
         ]);
     }
 
-    /**
-     * Creates a new Rental model.
-     * If creation is successful, the browser will be redirected to the 'view' page.
-     * @return mixed
-     */
     public function actionCreate()
     {
         $model = new Rental();
 
         if ($this->request->isPost) {
             if ($model->load($this->request->post()) && $model->save()) {
+                Yii::$app->session->setFlash('success', 'Заявка на аренду успешно создана.');
                 return $this->redirect(['view', 'id' => $model->id]);
             }
         } else {
@@ -78,16 +63,12 @@ class RentalController extends Controller
 
         return $this->render('create', [
             'model' => $model,
+            'bikes' => ArrayHelper::map(Bike::find()->all(), 'id', 'name'),
+            'statuses' => ArrayHelper::map(RentalStatus::find()->all(), 'id', 'status'),
+            'users' => ArrayHelper::map(User::find()->all(), 'id', 'email'),
         ]);
     }
 
-    /**
-     * Updates an existing Rental model.
-     * If update is successful, the browser will be redirected to the 'view' page.
-     * @param int $id ID
-     * @return mixed
-     * @throws NotFoundHttpException if the model cannot be found
-     */
     public function actionUpdate($id)
     {
         $model = $this->findModel($id);
@@ -98,16 +79,12 @@ class RentalController extends Controller
 
         return $this->render('update', [
             'model' => $model,
+            'bikes' => ArrayHelper::map(Bike::find()->all(), 'id', 'name'),
+            'statuses' => ArrayHelper::map(RentalStatus::find()->all(), 'id', 'status'),
+            'users' => ArrayHelper::map(User::find()->all(), 'id', 'email'),
         ]);
     }
 
-    /**
-     * Deletes an existing Rental model.
-     * If deletion is successful, the browser will be redirected to the 'index' page.
-     * @param int $id ID
-     * @return mixed
-     * @throws NotFoundHttpException if the model cannot be found
-     */
     public function actionDelete($id)
     {
         $this->findModel($id)->delete();
@@ -115,13 +92,6 @@ class RentalController extends Controller
         return $this->redirect(['index']);
     }
 
-    /**
-     * Finds the Rental model based on its primary key value.
-     * If the model is not found, a 404 HTTP exception will be thrown.
-     * @param int $id ID
-     * @return Rental the loaded model
-     * @throws NotFoundHttpException if the model cannot be found
-     */
     protected function findModel($id)
     {
         if (($model = Rental::findOne($id)) !== null) {

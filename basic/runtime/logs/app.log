@@ -386,3 +386,529 @@ $_SERVER = [
     'argv' => []
     'argc' => 0
 ]
+2026-12-12 09:54:16 [127.0.0.1][-][kvk3htpnvfehhp1c2656hrj48a51v8oi][error][yii\db\Exception] PDOException: SQLSTATE[HY000] [1049] Unknown database 'ebike_rental' in C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php:721
+Stack trace:
+#0 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(721): PDO->__construct()
+#1 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(636): yii\db\Connection->createPdoInstance()
+#2 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(1066): yii\db\Connection->open()
+#3 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(1053): yii\db\Connection->getMasterPdo()
+#4 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo()
+#5 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare()
+#6 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal()
+#7 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\mysql\Schema.php(370): yii\db\Command->queryAll()
+#8 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\mysql\Schema.php(138): yii\db\mysql\Schema->findColumns()
+#9 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Schema.php(757): yii\db\mysql\Schema->loadTableSchema()
+#10 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Schema.php(193): yii\db\Schema->getTableMetadata()
+#11 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\ActiveRecord.php(434): yii\db\Schema->getTableSchema()
+#12 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\ActiveRecord.php(468): yii\db\ActiveRecord::getTableSchema()
+#13 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\BaseActiveRecord.php(505): yii\db\ActiveRecord->attributes()
+#14 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\BaseActiveRecord.php(288): yii\db\BaseActiveRecord->hasAttribute()
+#15 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\validators\Validator.php(257): yii\db\BaseActiveRecord->__get()
+#16 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Model.php(384): yii\validators\Validator->validateAttributes()
+#17 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\models\RentalSearch.php(53): yii\base\Model->validate()
+#18 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\controllers\RentalController.php(41): app\models\RentalSearch->search()
+#19 [internal function]: app\controllers\RentalController->actionIndex()
+#20 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array()
+#21 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams()
+#22 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction()
+#23 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction()
+#24 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest()
+#25 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\web\index.php(12): yii\base\Application->run()
+#26 {main}
+
+Next yii\db\Exception: SQLSTATE[HY000] [1049] Unknown database 'ebike_rental' in C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php:647
+Stack trace:
+#0 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(1066): yii\db\Connection->open()
+#1 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(1053): yii\db\Connection->getMasterPdo()
+#2 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo()
+#3 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare()
+#4 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal()
+#5 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\mysql\Schema.php(370): yii\db\Command->queryAll()
+#6 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\mysql\Schema.php(138): yii\db\mysql\Schema->findColumns()
+#7 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Schema.php(757): yii\db\mysql\Schema->loadTableSchema()
+#8 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Schema.php(193): yii\db\Schema->getTableMetadata()
+#9 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\ActiveRecord.php(434): yii\db\Schema->getTableSchema()
+#10 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\ActiveRecord.php(468): yii\db\ActiveRecord::getTableSchema()
+#11 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\BaseActiveRecord.php(505): yii\db\ActiveRecord->attributes()
+#12 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\BaseActiveRecord.php(288): yii\db\BaseActiveRecord->hasAttribute()
+#13 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\validators\Validator.php(257): yii\db\BaseActiveRecord->__get()
+#14 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Model.php(384): yii\validators\Validator->validateAttributes()
+#15 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\models\RentalSearch.php(53): yii\base\Model->validate()
+#16 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\controllers\RentalController.php(41): app\models\RentalSearch->search()
+#17 [internal function]: app\controllers\RentalController->actionIndex()
+#18 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array()
+#19 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams()
+#20 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction()
+#21 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction()
+#22 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest()
+#23 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\web\index.php(12): yii\base\Application->run()
+#24 {main}
+Additional Information:
+Array
+(
+    [0] => HY000
+    [1] => 1049
+    [2] => Unknown database 'ebike_rental'
+)
+
+2026-12-12 09:54:16 [127.0.0.1][-][kvk3htpnvfehhp1c2656hrj48a51v8oi][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => 'kvk3htpnvfehhp1c2656hrj48a51v8oi'
+    '_csrf' => 'c758cf1785edf5c0663c35e85b1c38ddcb9a40154a667bcb28a08c0f36e26c88a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"uR3wWftaFgOGU45cGxxeRhDCJkO6h3h9\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => '127.0.0.1'
+    'HTTP_X_REAL_IP' => '127.0.0.1'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Microsoft Edge\";v=\"158\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://127.0.0.1/EKZAMEN_TRAINING/basic/web/index.php?r=rental/create'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru,en;q=0.9,en-GB;q=0.8,en-US;q=0.7'
+    'HTTP_COOKIE' => 'PHPSESSID=kvk3htpnvfehhp1c2656hrj48a51v8oi; _csrf=c758cf1785edf5c0663c35e85b1c38ddcb9a40154a667bcb28a08c0f36e26c88a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22uR3wWftaFgOGU45cGxxeRhDCJkO6h3h9%22%3B%7D'
+    'PATH' => 'c:\\openserver\\modules\\php\\PHP_8.0\\ext;c:\\openserver\\modules\\php\\PHP_8.0\\pear;c:\\openserver\\modules\\php\\PHP_8.0\\pear\\bin;c:\\openserver\\modules\\php\\PHP_8.0;c:\\openserver\\modules\\wget\\bin;c:\\openserver\\modules\\database\\MySQL-8.0\\bin;c:\\openserver\\modules\\http\\Apache_2.4-PHP_8.0+Nginx_1.19\\bin;c:\\openserver\\modules\\http\\Apache_2.4-PHP_8.0+Nginx_1.19;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\system32\\Wbem;C:\\Windows\\SysWOW64'
+    'SystemRoot' => 'C:\\Windows'
+    'COMSPEC' => 'C:\\Windows\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW'
+    'WINDIR' => 'C:\\Windows'
+    'SERVER_SIGNATURE' => ''
+    'SERVER_SOFTWARE' => 'Apache'
+    'SERVER_NAME' => '127.0.0.1'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/OpenServer/domains/r2'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/OpenServer/domains/r2'
+    'SERVER_ADMIN' => '[no address given]'
+    'SCRIPT_FILENAME' => 'C:/OpenServer/domains/r2/EKZAMEN_TRAINING/basic/web/index.php'
+    'REMOTE_PORT' => '51211'
+    'REDIRECT_URL' => '/EKZAMEN_TRAINING/basic/web/rental/index'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.0'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/EKZAMEN_TRAINING/basic/web/rental/index'
+    'SCRIPT_NAME' => '/EKZAMEN_TRAINING/basic/web/index.php'
+    'PHP_SELF' => '/EKZAMEN_TRAINING/basic/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797058456.0313
+    'REQUEST_TIME' => 1797058456
+    'argv' => []
+    'argc' => 0
+]
+2026-12-12 09:54:23 [127.0.0.1][-][kvk3htpnvfehhp1c2656hrj48a51v8oi][error][yii\db\Exception] PDOException: SQLSTATE[HY000] [1049] Unknown database 'ebike_rental' in C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php:721
+Stack trace:
+#0 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(721): PDO->__construct()
+#1 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(636): yii\db\Connection->createPdoInstance()
+#2 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(1066): yii\db\Connection->open()
+#3 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(1053): yii\db\Connection->getMasterPdo()
+#4 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo()
+#5 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare()
+#6 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal()
+#7 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\mysql\Schema.php(370): yii\db\Command->queryAll()
+#8 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\mysql\Schema.php(138): yii\db\mysql\Schema->findColumns()
+#9 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Schema.php(757): yii\db\mysql\Schema->loadTableSchema()
+#10 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Schema.php(193): yii\db\Schema->getTableMetadata()
+#11 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\ActiveRecord.php(434): yii\db\Schema->getTableSchema()
+#12 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\ActiveRecord.php(468): yii\db\ActiveRecord::getTableSchema()
+#13 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\BaseActiveRecord.php(505): yii\db\ActiveRecord->attributes()
+#14 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\BaseActiveRecord.php(288): yii\db\BaseActiveRecord->hasAttribute()
+#15 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\validators\Validator.php(257): yii\db\BaseActiveRecord->__get()
+#16 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Model.php(384): yii\validators\Validator->validateAttributes()
+#17 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\models\BikeSearch.php(53): yii\base\Model->validate()
+#18 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\controllers\BikeController.php(41): app\models\BikeSearch->search()
+#19 [internal function]: app\controllers\BikeController->actionIndex()
+#20 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array()
+#21 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams()
+#22 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction()
+#23 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction()
+#24 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest()
+#25 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\web\index.php(12): yii\base\Application->run()
+#26 {main}
+
+Next yii\db\Exception: SQLSTATE[HY000] [1049] Unknown database 'ebike_rental' in C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php:647
+Stack trace:
+#0 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(1066): yii\db\Connection->open()
+#1 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(1053): yii\db\Connection->getMasterPdo()
+#2 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo()
+#3 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare()
+#4 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal()
+#5 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\mysql\Schema.php(370): yii\db\Command->queryAll()
+#6 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\mysql\Schema.php(138): yii\db\mysql\Schema->findColumns()
+#7 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Schema.php(757): yii\db\mysql\Schema->loadTableSchema()
+#8 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Schema.php(193): yii\db\Schema->getTableMetadata()
+#9 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\ActiveRecord.php(434): yii\db\Schema->getTableSchema()
+#10 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\ActiveRecord.php(468): yii\db\ActiveRecord::getTableSchema()
+#11 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\BaseActiveRecord.php(505): yii\db\ActiveRecord->attributes()
+#12 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\BaseActiveRecord.php(288): yii\db\BaseActiveRecord->hasAttribute()
+#13 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\validators\Validator.php(257): yii\db\BaseActiveRecord->__get()
+#14 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Model.php(384): yii\validators\Validator->validateAttributes()
+#15 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\models\BikeSearch.php(53): yii\base\Model->validate()
+#16 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\controllers\BikeController.php(41): app\models\BikeSearch->search()
+#17 [internal function]: app\controllers\BikeController->actionIndex()
+#18 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array()
+#19 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams()
+#20 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction()
+#21 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction()
+#22 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest()
+#23 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\web\index.php(12): yii\base\Application->run()
+#24 {main}
+Additional Information:
+Array
+(
+    [0] => HY000
+    [1] => 1049
+    [2] => Unknown database 'ebike_rental'
+)
+
+2026-12-12 09:54:23 [127.0.0.1][-][kvk3htpnvfehhp1c2656hrj48a51v8oi][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => 'kvk3htpnvfehhp1c2656hrj48a51v8oi'
+    '_csrf' => 'c758cf1785edf5c0663c35e85b1c38ddcb9a40154a667bcb28a08c0f36e26c88a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"uR3wWftaFgOGU45cGxxeRhDCJkO6h3h9\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => '127.0.0.1'
+    'HTTP_X_REAL_IP' => '127.0.0.1'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Microsoft Edge\";v=\"158\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://127.0.0.1/EKZAMEN_TRAINING/basic/web/index.php?r=rental/create'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru,en;q=0.9,en-GB;q=0.8,en-US;q=0.7'
+    'HTTP_COOKIE' => 'PHPSESSID=kvk3htpnvfehhp1c2656hrj48a51v8oi; _csrf=c758cf1785edf5c0663c35e85b1c38ddcb9a40154a667bcb28a08c0f36e26c88a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22uR3wWftaFgOGU45cGxxeRhDCJkO6h3h9%22%3B%7D'
+    'PATH' => 'c:\\openserver\\modules\\php\\PHP_8.0\\ext;c:\\openserver\\modules\\php\\PHP_8.0\\pear;c:\\openserver\\modules\\php\\PHP_8.0\\pear\\bin;c:\\openserver\\modules\\php\\PHP_8.0;c:\\openserver\\modules\\wget\\bin;c:\\openserver\\modules\\database\\MySQL-8.0\\bin;c:\\openserver\\modules\\http\\Apache_2.4-PHP_8.0+Nginx_1.19\\bin;c:\\openserver\\modules\\http\\Apache_2.4-PHP_8.0+Nginx_1.19;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\system32\\Wbem;C:\\Windows\\SysWOW64'
+    'SystemRoot' => 'C:\\Windows'
+    'COMSPEC' => 'C:\\Windows\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW'
+    'WINDIR' => 'C:\\Windows'
+    'SERVER_SIGNATURE' => ''
+    'SERVER_SOFTWARE' => 'Apache'
+    'SERVER_NAME' => '127.0.0.1'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/OpenServer/domains/r2'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/OpenServer/domains/r2'
+    'SERVER_ADMIN' => '[no address given]'
+    'SCRIPT_FILENAME' => 'C:/OpenServer/domains/r2/EKZAMEN_TRAINING/basic/web/index.php'
+    'REMOTE_PORT' => '51217'
+    'REDIRECT_URL' => '/EKZAMEN_TRAINING/basic/web/bike/index'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.0'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/EKZAMEN_TRAINING/basic/web/bike/index'
+    'SCRIPT_NAME' => '/EKZAMEN_TRAINING/basic/web/index.php'
+    'PHP_SELF' => '/EKZAMEN_TRAINING/basic/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797058463.3943
+    'REQUEST_TIME' => 1797058463
+    'argv' => []
+    'argc' => 0
+]
+2026-12-12 09:54:25 [127.0.0.1][-][kvk3htpnvfehhp1c2656hrj48a51v8oi][error][yii\db\Exception] PDOException: SQLSTATE[HY000] [1049] Unknown database 'ebike_rental' in C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php:721
+Stack trace:
+#0 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(721): PDO->__construct()
+#1 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(636): yii\db\Connection->createPdoInstance()
+#2 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(1066): yii\db\Connection->open()
+#3 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(1053): yii\db\Connection->getMasterPdo()
+#4 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo()
+#5 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare()
+#6 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal()
+#7 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\mysql\Schema.php(370): yii\db\Command->queryAll()
+#8 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\mysql\Schema.php(138): yii\db\mysql\Schema->findColumns()
+#9 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Schema.php(757): yii\db\mysql\Schema->loadTableSchema()
+#10 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Schema.php(193): yii\db\Schema->getTableMetadata()
+#11 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\ActiveRecord.php(434): yii\db\Schema->getTableSchema()
+#12 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\ActiveRecord.php(468): yii\db\ActiveRecord::getTableSchema()
+#13 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\BaseActiveRecord.php(505): yii\db\ActiveRecord->attributes()
+#14 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\BaseActiveRecord.php(288): yii\db\BaseActiveRecord->hasAttribute()
+#15 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\validators\Validator.php(257): yii\db\BaseActiveRecord->__get()
+#16 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Model.php(384): yii\validators\Validator->validateAttributes()
+#17 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\models\RentalSearch.php(53): yii\base\Model->validate()
+#18 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\controllers\RentalController.php(41): app\models\RentalSearch->search()
+#19 [internal function]: app\controllers\RentalController->actionIndex()
+#20 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array()
+#21 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams()
+#22 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction()
+#23 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction()
+#24 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest()
+#25 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\web\index.php(12): yii\base\Application->run()
+#26 {main}
+
+Next yii\db\Exception: SQLSTATE[HY000] [1049] Unknown database 'ebike_rental' in C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php:647
+Stack trace:
+#0 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(1066): yii\db\Connection->open()
+#1 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(1053): yii\db\Connection->getMasterPdo()
+#2 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo()
+#3 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare()
+#4 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal()
+#5 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\mysql\Schema.php(370): yii\db\Command->queryAll()
+#6 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\mysql\Schema.php(138): yii\db\mysql\Schema->findColumns()
+#7 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Schema.php(757): yii\db\mysql\Schema->loadTableSchema()
+#8 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Schema.php(193): yii\db\Schema->getTableMetadata()
+#9 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\ActiveRecord.php(434): yii\db\Schema->getTableSchema()
+#10 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\ActiveRecord.php(468): yii\db\ActiveRecord::getTableSchema()
+#11 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\BaseActiveRecord.php(505): yii\db\ActiveRecord->attributes()
+#12 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\BaseActiveRecord.php(288): yii\db\BaseActiveRecord->hasAttribute()
+#13 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\validators\Validator.php(257): yii\db\BaseActiveRecord->__get()
+#14 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Model.php(384): yii\validators\Validator->validateAttributes()
+#15 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\models\RentalSearch.php(53): yii\base\Model->validate()
+#16 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\controllers\RentalController.php(41): app\models\RentalSearch->search()
+#17 [internal function]: app\controllers\RentalController->actionIndex()
+#18 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array()
+#19 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams()
+#20 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction()
+#21 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction()
+#22 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest()
+#23 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\web\index.php(12): yii\base\Application->run()
+#24 {main}
+Additional Information:
+Array
+(
+    [0] => HY000
+    [1] => 1049
+    [2] => Unknown database 'ebike_rental'
+)
+
+2026-12-12 09:54:25 [127.0.0.1][-][kvk3htpnvfehhp1c2656hrj48a51v8oi][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => 'kvk3htpnvfehhp1c2656hrj48a51v8oi'
+    '_csrf' => 'c758cf1785edf5c0663c35e85b1c38ddcb9a40154a667bcb28a08c0f36e26c88a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"uR3wWftaFgOGU45cGxxeRhDCJkO6h3h9\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => '127.0.0.1'
+    'HTTP_X_REAL_IP' => '127.0.0.1'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Microsoft Edge\";v=\"158\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://127.0.0.1/EKZAMEN_TRAINING/basic/web/index.php?r=rental/create'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru,en;q=0.9,en-GB;q=0.8,en-US;q=0.7'
+    'HTTP_COOKIE' => 'PHPSESSID=kvk3htpnvfehhp1c2656hrj48a51v8oi; _csrf=c758cf1785edf5c0663c35e85b1c38ddcb9a40154a667bcb28a08c0f36e26c88a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22uR3wWftaFgOGU45cGxxeRhDCJkO6h3h9%22%3B%7D'
+    'PATH' => 'c:\\openserver\\modules\\php\\PHP_8.0\\ext;c:\\openserver\\modules\\php\\PHP_8.0\\pear;c:\\openserver\\modules\\php\\PHP_8.0\\pear\\bin;c:\\openserver\\modules\\php\\PHP_8.0;c:\\openserver\\modules\\wget\\bin;c:\\openserver\\modules\\database\\MySQL-8.0\\bin;c:\\openserver\\modules\\http\\Apache_2.4-PHP_8.0+Nginx_1.19\\bin;c:\\openserver\\modules\\http\\Apache_2.4-PHP_8.0+Nginx_1.19;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\system32\\Wbem;C:\\Windows\\SysWOW64'
+    'SystemRoot' => 'C:\\Windows'
+    'COMSPEC' => 'C:\\Windows\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW'
+    'WINDIR' => 'C:\\Windows'
+    'SERVER_SIGNATURE' => ''
+    'SERVER_SOFTWARE' => 'Apache'
+    'SERVER_NAME' => '127.0.0.1'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/OpenServer/domains/r2'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/OpenServer/domains/r2'
+    'SERVER_ADMIN' => '[no address given]'
+    'SCRIPT_FILENAME' => 'C:/OpenServer/domains/r2/EKZAMEN_TRAINING/basic/web/index.php'
+    'REMOTE_PORT' => '51222'
+    'REDIRECT_URL' => '/EKZAMEN_TRAINING/basic/web/rental/index'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.0'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/EKZAMEN_TRAINING/basic/web/rental/index'
+    'SCRIPT_NAME' => '/EKZAMEN_TRAINING/basic/web/index.php'
+    'PHP_SELF' => '/EKZAMEN_TRAINING/basic/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797058465.0703
+    'REQUEST_TIME' => 1797058465
+    'argv' => []
+    'argc' => 0
+]
+2026-12-12 09:54:29 [127.0.0.1][-][kvk3htpnvfehhp1c2656hrj48a51v8oi][error][yii\db\Exception] PDOException: SQLSTATE[HY000] [1049] Unknown database 'ebike_rental' in C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php:721
+Stack trace:
+#0 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(721): PDO->__construct()
+#1 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(636): yii\db\Connection->createPdoInstance()
+#2 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(1066): yii\db\Connection->open()
+#3 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(1053): yii\db\Connection->getMasterPdo()
+#4 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo()
+#5 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare()
+#6 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal()
+#7 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\mysql\Schema.php(370): yii\db\Command->queryAll()
+#8 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\mysql\Schema.php(138): yii\db\mysql\Schema->findColumns()
+#9 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Schema.php(757): yii\db\mysql\Schema->loadTableSchema()
+#10 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Schema.php(193): yii\db\Schema->getTableMetadata()
+#11 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\ActiveRecord.php(434): yii\db\Schema->getTableSchema()
+#12 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\ActiveRecord.php(468): yii\db\ActiveRecord::getTableSchema()
+#13 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\BaseActiveRecord.php(505): yii\db\ActiveRecord->attributes()
+#14 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\BaseActiveRecord.php(288): yii\db\BaseActiveRecord->hasAttribute()
+#15 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\validators\Validator.php(257): yii\db\BaseActiveRecord->__get()
+#16 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Model.php(384): yii\validators\Validator->validateAttributes()
+#17 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\models\BikeSearch.php(53): yii\base\Model->validate()
+#18 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\controllers\BikeController.php(41): app\models\BikeSearch->search()
+#19 [internal function]: app\controllers\BikeController->actionIndex()
+#20 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array()
+#21 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams()
+#22 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction()
+#23 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction()
+#24 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest()
+#25 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\web\index.php(12): yii\base\Application->run()
+#26 {main}
+
+Next yii\db\Exception: SQLSTATE[HY000] [1049] Unknown database 'ebike_rental' in C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php:647
+Stack trace:
+#0 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(1066): yii\db\Connection->open()
+#1 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Connection.php(1053): yii\db\Connection->getMasterPdo()
+#2 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo()
+#3 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare()
+#4 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal()
+#5 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\mysql\Schema.php(370): yii\db\Command->queryAll()
+#6 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\mysql\Schema.php(138): yii\db\mysql\Schema->findColumns()
+#7 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Schema.php(757): yii\db\mysql\Schema->loadTableSchema()
+#8 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\Schema.php(193): yii\db\Schema->getTableMetadata()
+#9 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\ActiveRecord.php(434): yii\db\Schema->getTableSchema()
+#10 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\ActiveRecord.php(468): yii\db\ActiveRecord::getTableSchema()
+#11 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\BaseActiveRecord.php(505): yii\db\ActiveRecord->attributes()
+#12 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\db\BaseActiveRecord.php(288): yii\db\BaseActiveRecord->hasAttribute()
+#13 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\validators\Validator.php(257): yii\db\BaseActiveRecord->__get()
+#14 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Model.php(384): yii\validators\Validator->validateAttributes()
+#15 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\models\BikeSearch.php(53): yii\base\Model->validate()
+#16 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\controllers\BikeController.php(41): app\models\BikeSearch->search()
+#17 [internal function]: app\controllers\BikeController->actionIndex()
+#18 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array()
+#19 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams()
+#20 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction()
+#21 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction()
+#22 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest()
+#23 C:\OpenServer\domains\r2\EKZAMEN_TRAINING\basic\web\index.php(12): yii\base\Application->run()
+#24 {main}
+Additional Information:
+Array
+(
+    [0] => HY000
+    [1] => 1049
+    [2] => Unknown database 'ebike_rental'
+)
+
+2026-12-12 09:54:29 [127.0.0.1][-][kvk3htpnvfehhp1c2656hrj48a51v8oi][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => 'kvk3htpnvfehhp1c2656hrj48a51v8oi'
+    '_csrf' => 'c758cf1785edf5c0663c35e85b1c38ddcb9a40154a667bcb28a08c0f36e26c88a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"uR3wWftaFgOGU45cGxxeRhDCJkO6h3h9\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'huuuput'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => '127.0.0.1'
+    'HTTP_X_REAL_IP' => '127.0.0.1'
+    'HTTP_X_FORWARDED_PROTO' => 'http'
+    'HTTP_CONNECTION' => 'close'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Microsoft Edge\";v=\"158\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://127.0.0.1/EKZAMEN_TRAINING/basic/web/site/index'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'ru,en;q=0.9,en-GB;q=0.8,en-US;q=0.7'
+    'HTTP_COOKIE' => 'PHPSESSID=kvk3htpnvfehhp1c2656hrj48a51v8oi; _csrf=c758cf1785edf5c0663c35e85b1c38ddcb9a40154a667bcb28a08c0f36e26c88a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22uR3wWftaFgOGU45cGxxeRhDCJkO6h3h9%22%3B%7D'
+    'PATH' => 'c:\\openserver\\modules\\php\\PHP_8.0\\ext;c:\\openserver\\modules\\php\\PHP_8.0\\pear;c:\\openserver\\modules\\php\\PHP_8.0\\pear\\bin;c:\\openserver\\modules\\php\\PHP_8.0;c:\\openserver\\modules\\wget\\bin;c:\\openserver\\modules\\database\\MySQL-8.0\\bin;c:\\openserver\\modules\\http\\Apache_2.4-PHP_8.0+Nginx_1.19\\bin;c:\\openserver\\modules\\http\\Apache_2.4-PHP_8.0+Nginx_1.19;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\system32\\Wbem;C:\\Windows\\SysWOW64'
+    'SystemRoot' => 'C:\\Windows'
+    'COMSPEC' => 'C:\\Windows\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW'
+    'WINDIR' => 'C:\\Windows'
+    'SERVER_SIGNATURE' => ''
+    'SERVER_SOFTWARE' => 'Apache'
+    'SERVER_NAME' => '127.0.0.1'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/OpenServer/domains/r2'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/OpenServer/domains/r2'
+    'SERVER_ADMIN' => '[no address given]'
+    'SCRIPT_FILENAME' => 'C:/OpenServer/domains/r2/EKZAMEN_TRAINING/basic/web/index.php'
+    'REMOTE_PORT' => '51237'
+    'REDIRECT_URL' => '/EKZAMEN_TRAINING/basic/web/bike/index'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.0'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/EKZAMEN_TRAINING/basic/web/bike/index'
+    'SCRIPT_NAME' => '/EKZAMEN_TRAINING/basic/web/index.php'
+    'PHP_SELF' => '/EKZAMEN_TRAINING/basic/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797058469.8506
+    'REQUEST_TIME' => 1797058469
+    'argv' => []
+    'argc' => 0
+]
